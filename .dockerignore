@@ -1,0 +1,42 @@
+.next
+out
+dist
+build
+
+# Dependencies
+node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Local env files (do NOT include these in the image)
+.env
+.env.local
+.env.*.local
+.env.test
+
+# Editor directories
+.vscode
+.idea
+
+# OS files
+.DS_Store
+
+# Docker / CI
+Dockerfile
+docker-compose*.yml
+
+# Test output
+coverage
+
+# Vercel / build output
+.vercel
+.vercel_build_output
+
+# Cache / misc
+.cache
+.turbo
